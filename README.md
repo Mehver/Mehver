@@ -22,9 +22,7 @@
             <p>This is my main account, which contains some of my more polished independent projects.</p>
         	<a href='https://github.com/Mehver'><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a>
             <br>
-            <a href='https://hub.docker.com/u/titanrgb'><img src="https://img.shields.io/badge/-DockerHub@titanrgb-1c90ed?style=flat&amp;logo=Docker&amp;logoColor=white" referrerpolicy="no-referrer" alt="DockerHub">
-            <br>
-            <a href='https://hub.docker.com/u/opdmc'><img src="https://img.shields.io/badge/-DockerHub@opdmc-1c90ed?style=flat&amp;logo=Docker&amp;logoColor=white" referrerpolicy="no-referrer" alt="DockerHub">
+            <a href='https://hub.docker.com/u/titanrgb'><img src="https://img.shields.io/badge/-DockerHub-1c90ed?style=flat&amp;logo=Docker&amp;logoColor=white" referrerpolicy="no-referrer" alt="DockerHub">
         </td>
         <td width="33%" valign="top">
         	<h3>MehverOSHW</h3>
