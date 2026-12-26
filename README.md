@@ -23,6 +23,8 @@
         	<a href='https://github.com/Mehver'><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a>
             <br>
             <a href='https://hub.docker.com/u/titanrgb'><img src="https://img.shields.io/badge/-DockerHub-1c90ed?style=flat&amp;logo=Docker&amp;logoColor=white" referrerpolicy="no-referrer" alt="DockerHub">
+            <br>
+            <a href='https://pypi.org/user/Mehver/'><img src="https://img.shields.io/badge/-PyPI-006DAD?style=flat&amp;logo=PyPI&amp;logoColor=white" referrerpolicy="no-referrer" alt="PyPI"></a>
         </td>
         <td width="33%" valign="top">
         	<h3>MehverOSHW</h3>
